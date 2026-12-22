@@ -1,0 +1,8 @@
+# Installed in Colab by the first cell of each notebook. Versions were not pinned in the runs behind the paper.
+lightkurve
+star-privateer
+astropy
+astroquery
+numpy
+scipy
+matplotlib
