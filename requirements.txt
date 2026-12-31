@@ -1,4 +1,7 @@
 # Installed in Colab by the first cell of each notebook. Versions were not pinned in the runs behind the paper.
+# Notebooks 01-05 gave the same periods and amplitudes on 31 December 2026 (Python 3.13) with:
+#   lightkurve 2.6.0, star-privateer 1.3.1, astropy 8.0.3, astroquery 0.4.12,
+#   numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2
 lightkurve
 star-privateer
 astropy

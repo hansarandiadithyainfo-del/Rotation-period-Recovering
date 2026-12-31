@@ -7,6 +7,7 @@ This guide lets anyone repeat the corrected analysis and check the numbers in th
 - Each notebook installs what it needs in its first cell (`pip install lightkurve star-privateer` and so on).
 - Each notebook downloads the TESS light curves from MAST itself. The data are public.
 - The package versions were not pinned when the paper's numbers were produced. Later versions of lightkurve, astropy or star-privateer may change the last digit of a result. Differences larger than the quoted errors would be worth reporting as an issue.
+- The code of notebooks 01–05 was run again on 31 December 2026 with the versions listed in [requirements.txt](requirements.txt), reading the same SPOC light-curve files from MAST's public copy on AWS. It gave the same periods and amplitudes as the saved outputs.
 
 ## Step 1: open a notebook in Colab
 
