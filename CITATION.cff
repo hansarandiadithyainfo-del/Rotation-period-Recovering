@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository and the tools it relies on (lightkurve, astropy, star-privateer)."
+type: software
+title: "Rotation-period-Recovering"
+abstract: "Notebooks that measure the rotation periods of GJ 1243 and HIP 33690 from TESS light curves with Lomb-Scargle and star-privateer."
+authors:
+  - family-names: Rathnayake
+    given-names: "Rankothge Hansarandi Adithya"
+repository-code: "https://github.com/hansarandiadithyainfo-del/Rotation-period-Recovering"
+license: MIT
